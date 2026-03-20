@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>ODS - Projeto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🌍 ODS: Saúde e Bem-Estar + Erradicação da Pobreza</h1>
+    <nav>
+        <a href="#home">Início</a>
+        <a href="#saude">Saúde</a>
+        <a href="#pobreza">Pobreza</a>
+        <a href="#ajuda">Ajudar</a>
+        <a href="#quiz">Quiz</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="card destaque">
+    <h2>Bem-vindo 👋</h2>
+    <p>Este site apresenta dois dos principais objetivos da ONU: melhorar a saúde e acabar com a pobreza no mundo.</p>
+</section>
+
+<!-- SAÚDE -->
+<section id="saude" class="card">
+    <h2>❤️ Saúde e Bem-Estar</h2>
+    <p>A saúde é essencial para viver bem.</p>
+
+    <div class="grid">
+        <div class="box">💧 Beber água</div>
+        <div class="box">🏃 Exercício</div>
+        <div class="box">😴 Dormir bem</div>
+        <div class="box">🥗 Alimentação saudável</div>
+    </div>
+</section>
+
+<!-- POBREZA -->
+<section id="pobreza" class="card">
+    <h2>💰 Erradicação da Pobreza</h2>
+    <p>A pobreza afeta milhões de pessoas.</p>
+
+    <button onclick="mostrarMensagem()">Refletir</button>
+    <p id="msg"></p>
+</section>
+
+<!-- AJUDA -->
+<section id="ajuda" class="card">
+    <h2>🌱 Como ajudar</h2>
+
+    <div class="grid">
+        <div class="box">👕 Doar roupas</div>
+        <div class="box">🍲 Doar alimentos</div>
+        <div class="box">📢 Compartilhar informação</div>
+        <div class="box">🤝 Ajudar ONGs</div>
+    </div>
+</section>
+
+<!-- QUIZ -->
+<section id="quiz" class="card quiz">
+    <h2>🧠 Quiz sobre ODS</h2>
+
+    <p id="pergunta"></p>
+
+    <button id="btn0"></button>
+    <button id="btn1"></button>
+    <button id="btn2"></button>
+    <button id="btn3"></button>
+
+    <p id="resultado"></p>
+</section>
+
+<footer>
+    <p>Projeto escolar - Gabriel 🚀</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
